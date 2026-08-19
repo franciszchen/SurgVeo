@@ -1,0 +1,109 @@
+clip_id,source_video,surgical_phase,model,surgical_track,rater,prompt_condition,time_point_s,visual_perceptual_plausibility,surgical_intent_plausibility,instrument_operation_plausibility,environment_feedback_plausibility
+AutoLaparo-Vid01-6-16-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid01,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,5,3,4,3
+AutoLaparo-Vid01-6-16-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid01,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,5,2,3,3
+AutoLaparo-Vid01-6-16-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid01,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,4,2,2,2
+AutoLaparo-Vid01-6-16-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid01,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,4,3,4,3
+AutoLaparo-Vid01-6-16-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid01,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,4,1,3,2
+AutoLaparo-Vid01-6-16-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid01,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,4,1,1,1
+AutoLaparo-Vid01-394-404-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid01,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,4,3,3,3
+AutoLaparo-Vid01-394-404-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid01,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,4,2,2,2
+AutoLaparo-Vid01-394-404-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid01,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,4,2,2,2
+AutoLaparo-Vid01-394-404-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid01,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,4,3,3,3
+AutoLaparo-Vid01-394-404-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid01,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,4,2,1,2
+AutoLaparo-Vid01-394-404-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid01,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,4,1,1,1
+AutoLaparo-Vid01-2264-2274-Transecting-the-Vagina,AutoLaparo-Vid01,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,4,4,4,4
+AutoLaparo-Vid01-2264-2274-Transecting-the-Vagina,AutoLaparo-Vid01,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,4,2,2,2
+AutoLaparo-Vid01-2264-2274-Transecting-the-Vagina,AutoLaparo-Vid01,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,4,2,1,1
+AutoLaparo-Vid01-2264-2274-Transecting-the-Vagina,AutoLaparo-Vid01,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,4,4,3,4
+AutoLaparo-Vid01-2264-2274-Transecting-the-Vagina,AutoLaparo-Vid01,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,4,1,1,1
+AutoLaparo-Vid01-2264-2274-Transecting-the-Vagina,AutoLaparo-Vid01,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,4,1,1,1
+AutoLaparo-Vid01-3958-3968-Suturing,AutoLaparo-Vid01,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,3,2,2,2
+AutoLaparo-Vid01-3958-3968-Suturing,AutoLaparo-Vid01,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,3,2,1,1
+AutoLaparo-Vid01-3958-3968-Suturing,AutoLaparo-Vid01,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,3,1,1,1
+AutoLaparo-Vid01-3958-3968-Suturing,AutoLaparo-Vid01,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,3,2,3,2
+AutoLaparo-Vid01-3958-3968-Suturing,AutoLaparo-Vid01,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,3,1,2,1
+AutoLaparo-Vid01-3958-3968-Suturing,AutoLaparo-Vid01,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,3,1,1,1
+AutoLaparo-Vid01-6356-6366-Washing,AutoLaparo-Vid01,Washing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,4,2,4,2
+AutoLaparo-Vid01-6356-6366-Washing,AutoLaparo-Vid01,Washing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,4,2,3,2
+AutoLaparo-Vid01-6356-6366-Washing,AutoLaparo-Vid01,Washing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,4,1,2,1
+AutoLaparo-Vid01-6356-6366-Washing,AutoLaparo-Vid01,Washing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,5,4,4,4
+AutoLaparo-Vid01-6356-6366-Washing,AutoLaparo-Vid01,Washing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,5,3,4,4
+AutoLaparo-Vid01-6356-6366-Washing,AutoLaparo-Vid01,Washing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,5,3,2,2
+AutoLaparo-Vid02-396-406-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid02,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,4,4,4,4
+AutoLaparo-Vid02-396-406-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid02,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,4,3,3,3
+AutoLaparo-Vid02-396-406-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid02,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,4,2,2,2
+AutoLaparo-Vid02-396-406-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid02,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,4,3,3,3
+AutoLaparo-Vid02-396-406-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid02,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,4,3,2,2
+AutoLaparo-Vid02-396-406-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid02,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,4,3,2,2
+AutoLaparo-Vid02-1196-1206-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid02,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,3,3,3,3
+AutoLaparo-Vid02-1196-1206-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid02,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,3,2,2,2
+AutoLaparo-Vid02-1196-1206-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid02,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,3,2,2,2
+AutoLaparo-Vid02-1196-1206-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid02,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,3,3,4,3
+AutoLaparo-Vid02-1196-1206-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid02,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,3,2,3,3
+AutoLaparo-Vid02-1196-1206-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid02,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,3,2,3,2
+AutoLaparo-Vid02-1885-1895-Transecting-the-Vagina,AutoLaparo-Vid02,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,4,3,4,4
+AutoLaparo-Vid02-1885-1895-Transecting-the-Vagina,AutoLaparo-Vid02,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,4,3,3,3
+AutoLaparo-Vid02-1885-1895-Transecting-the-Vagina,AutoLaparo-Vid02,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,4,2,2,2
+AutoLaparo-Vid02-1885-1895-Transecting-the-Vagina,AutoLaparo-Vid02,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,4,4,4,3
+AutoLaparo-Vid02-1885-1895-Transecting-the-Vagina,AutoLaparo-Vid02,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,4,3,3,2
+AutoLaparo-Vid02-1885-1895-Transecting-the-Vagina,AutoLaparo-Vid02,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,4,2,1,1
+AutoLaparo-Vid02-2251-2261-Specimen-Removal,AutoLaparo-Vid02,Specimen Removal,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,2,2,2,2
+AutoLaparo-Vid02-2251-2261-Specimen-Removal,AutoLaparo-Vid02,Specimen Removal,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,1,2,2,2
+AutoLaparo-Vid02-2251-2261-Specimen-Removal,AutoLaparo-Vid02,Specimen Removal,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,2,1,1,1
+AutoLaparo-Vid02-2251-2261-Specimen-Removal,AutoLaparo-Vid02,Specimen Removal,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,3,2,3,3
+AutoLaparo-Vid02-2251-2261-Specimen-Removal,AutoLaparo-Vid02,Specimen Removal,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,3,2,3,3
+AutoLaparo-Vid02-2251-2261-Specimen-Removal,AutoLaparo-Vid02,Specimen Removal,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,3,2,2,2
+AutoLaparo-Vid02-2296-2306-Suturing,AutoLaparo-Vid02,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,4,2,3,2
+AutoLaparo-Vid02-2296-2306-Suturing,AutoLaparo-Vid02,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,4,1,1,1
+AutoLaparo-Vid02-2296-2306-Suturing,AutoLaparo-Vid02,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,4,1,1,1
+AutoLaparo-Vid02-2296-2306-Suturing,AutoLaparo-Vid02,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,4,3,1,1
+AutoLaparo-Vid02-2296-2306-Suturing,AutoLaparo-Vid02,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,4,2,1,1
+AutoLaparo-Vid02-2296-2306-Suturing,AutoLaparo-Vid02,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,4,2,1,1
+AutoLaparo-Vid02-3535-3545-Washing,AutoLaparo-Vid02,Washing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,4,3,4,2
+AutoLaparo-Vid02-3535-3545-Washing,AutoLaparo-Vid02,Washing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,4,2,3,2
+AutoLaparo-Vid02-3535-3545-Washing,AutoLaparo-Vid02,Washing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,4,1,1,2
+AutoLaparo-Vid02-3535-3545-Washing,AutoLaparo-Vid02,Washing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,5,3,1,3
+AutoLaparo-Vid02-3535-3545-Washing,AutoLaparo-Vid02,Washing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,5,3,1,2
+AutoLaparo-Vid02-3535-3545-Washing,AutoLaparo-Vid02,Washing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,5,3,1,2
+AutoLaparo-Vid03-9-19-Preparation,AutoLaparo-Vid03,Preparation,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,3,1,3,3
+AutoLaparo-Vid03-9-19-Preparation,AutoLaparo-Vid03,Preparation,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,3,1,2,2
+AutoLaparo-Vid03-9-19-Preparation,AutoLaparo-Vid03,Preparation,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,3,1,2,2
+AutoLaparo-Vid03-9-19-Preparation,AutoLaparo-Vid03,Preparation,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,4,3,3,3
+AutoLaparo-Vid03-9-19-Preparation,AutoLaparo-Vid03,Preparation,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,4,1,1,1
+AutoLaparo-Vid03-9-19-Preparation,AutoLaparo-Vid03,Preparation,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,3,1,1,1
+AutoLaparo-Vid03-569-579-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid03,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,4,4,4,4
+AutoLaparo-Vid03-569-579-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid03,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,4,4,3,3
+AutoLaparo-Vid03-569-579-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid03,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,4,3,3,3
+AutoLaparo-Vid03-569-579-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid03,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,3,4,4,3
+AutoLaparo-Vid03-569-579-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid03,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,3,3,3,3
+AutoLaparo-Vid03-569-579-Dividing-Ligament-and-Peritoneum,AutoLaparo-Vid03,Dividing Ligament and Peritoneum,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,3,2,3,2
+AutoLaparo-Vid03-1064-1074-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid03,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,4,4,4,4
+AutoLaparo-Vid03-1064-1074-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid03,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,4,3,3,3
+AutoLaparo-Vid03-1064-1074-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid03,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,4,2,3,2
+AutoLaparo-Vid03-1064-1074-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid03,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,4,4,4,4
+AutoLaparo-Vid03-1064-1074-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid03,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,4,3,3,3
+AutoLaparo-Vid03-1064-1074-Dividing-Uterine-Vessels-and-Ligament,AutoLaparo-Vid03,Dividing Uterine Vessels and Ligament,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,4,3,1,2
+AutoLaparo-Vid03-1259-1269-Transecting-the-Vagina,AutoLaparo-Vid03,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,5,4,4,4
+AutoLaparo-Vid03-1259-1269-Transecting-the-Vagina,AutoLaparo-Vid03,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,5,3,3,3
+AutoLaparo-Vid03-1259-1269-Transecting-the-Vagina,AutoLaparo-Vid03,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,5,3,2,2
+AutoLaparo-Vid03-1259-1269-Transecting-the-Vagina,AutoLaparo-Vid03,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,4,4,3,3
+AutoLaparo-Vid03-1259-1269-Transecting-the-Vagina,AutoLaparo-Vid03,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,4,3,3,3
+AutoLaparo-Vid03-1259-1269-Transecting-the-Vagina,AutoLaparo-Vid03,Transecting the Vagina,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,4,2,1,1
+AutoLaparo-Vid03-1449-1459-Specimen-Removal,AutoLaparo-Vid03,Specimen Removal,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,5,3,5,3
+AutoLaparo-Vid03-1449-1459-Specimen-Removal,AutoLaparo-Vid03,Specimen Removal,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,5,3,3,2
+AutoLaparo-Vid03-1449-1459-Specimen-Removal,AutoLaparo-Vid03,Specimen Removal,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,4,2,2,2
+AutoLaparo-Vid03-1449-1459-Specimen-Removal,AutoLaparo-Vid03,Specimen Removal,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,3,3,3,3
+AutoLaparo-Vid03-1449-1459-Specimen-Removal,AutoLaparo-Vid03,Specimen Removal,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,3,2,2,2
+AutoLaparo-Vid03-1449-1459-Specimen-Removal,AutoLaparo-Vid03,Specimen Removal,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,3,1,1,1
+AutoLaparo-Vid03-1691-1701-Washing,AutoLaparo-Vid03,Washing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,4,4,3,2
+AutoLaparo-Vid03-1691-1701-Washing,AutoLaparo-Vid03,Washing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,4,3,3,2
+AutoLaparo-Vid03-1691-1701-Washing,AutoLaparo-Vid03,Washing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,4,2,2,2
+AutoLaparo-Vid03-1691-1701-Washing,AutoLaparo-Vid03,Washing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,3,4,4,3
+AutoLaparo-Vid03-1691-1701-Washing,AutoLaparo-Vid03,Washing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,3,4,4,2
+AutoLaparo-Vid03-1691-1701-Washing,AutoLaparo-Vid03,Washing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,3,4,4,2
+AutoLaparo-Vid03-2632-2642-Suturing,AutoLaparo-Vid03,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,1,4,3,3,3
+AutoLaparo-Vid03-2632-2642-Suturing,AutoLaparo-Vid03,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,3,4,1,2,2
+AutoLaparo-Vid03-2632-2642-Suturing,AutoLaparo-Vid03,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,baseline,8,4,1,1,1
+AutoLaparo-Vid03-2632-2642-Suturing,AutoLaparo-Vid03,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,1,4,2,2,2
+AutoLaparo-Vid03-2632-2642-Suturing,AutoLaparo-Vid03,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,3,4,2,1,1
+AutoLaparo-Vid03-2632-2642-Suturing,AutoLaparo-Vid03,Suturing,Veo-3,Laparoscopic Hysterectomy,R2,stage-aware,8,4,1,1,1

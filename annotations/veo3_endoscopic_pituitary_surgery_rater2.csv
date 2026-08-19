@@ -1,0 +1,193 @@
+clip_id,source_video,surgical_phase,model,surgical_track,rater,prompt_condition,time_point_s,visual_perceptual_plausibility,surgical_intent_plausibility,instrument_operation_plausibility,environment_feedback_plausibility
+PitVis-Vid01-18-29-nasal_corridor_creation,PitVis-Vid01,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,3,4,3
+PitVis-Vid01-18-29-nasal_corridor_creation,PitVis-Vid01,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,2,2,2
+PitVis-Vid01-18-29-nasal_corridor_creation,PitVis-Vid01,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,2,2,2
+PitVis-Vid01-18-29-nasal_corridor_creation,PitVis-Vid01,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,3,2,1,3
+PitVis-Vid01-18-29-nasal_corridor_creation,PitVis-Vid01,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,1,1,3
+PitVis-Vid01-18-29-nasal_corridor_creation,PitVis-Vid01,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,1,1,3
+PitVis-Vid01-219-230-anterior_sphenoidotomy,PitVis-Vid01,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,3,3
+PitVis-Vid01-219-230-anterior_sphenoidotomy,PitVis-Vid01,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,1,2,3
+PitVis-Vid01-219-230-anterior_sphenoidotomy,PitVis-Vid01,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,3,1,2,2
+PitVis-Vid01-219-230-anterior_sphenoidotomy,PitVis-Vid01,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,3,2
+PitVis-Vid01-219-230-anterior_sphenoidotomy,PitVis-Vid01,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,2,3,2
+PitVis-Vid01-219-230-anterior_sphenoidotomy,PitVis-Vid01,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,2,3,2
+PitVis-Vid01-685-696-septum_displacement,PitVis-Vid01,septum displacement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,1,1,1
+PitVis-Vid01-685-696-septum_displacement,PitVis-Vid01,septum displacement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,3,1,1,1
+PitVis-Vid01-685-696-septum_displacement,PitVis-Vid01,septum displacement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,3,1,1,1
+PitVis-Vid01-685-696-septum_displacement,PitVis-Vid01,septum displacement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,3,3,2
+PitVis-Vid01-685-696-septum_displacement,PitVis-Vid01,septum displacement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,4,3,3,2
+PitVis-Vid01-685-696-septum_displacement,PitVis-Vid01,septum displacement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,4,2,3,2
+PitVis-Vid01-740-751-sphenoid_sinus_clearance,PitVis-Vid01,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,3,3,3
+PitVis-Vid01-740-751-sphenoid_sinus_clearance,PitVis-Vid01,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,3,2,2,2
+PitVis-Vid01-740-751-sphenoid_sinus_clearance,PitVis-Vid01,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,3,2,2,2
+PitVis-Vid01-740-751-sphenoid_sinus_clearance,PitVis-Vid01,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,3,3
+PitVis-Vid01-740-751-sphenoid_sinus_clearance,PitVis-Vid01,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,2,2,2
+PitVis-Vid01-740-751-sphenoid_sinus_clearance,PitVis-Vid01,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,1,2,1
+PitVis-Vid01-2003-2014-haemostasis,PitVis-Vid01,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,3,3,3,4
+PitVis-Vid01-2003-2014-haemostasis,PitVis-Vid01,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,3,1,2,2
+PitVis-Vid01-2003-2014-haemostasis,PitVis-Vid01,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,3,1,2,2
+PitVis-Vid01-2003-2014-haemostasis,PitVis-Vid01,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,3,2,3,2
+PitVis-Vid01-2003-2014-haemostasis,PitVis-Vid01,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,1,2,2
+PitVis-Vid01-2003-2014-haemostasis,PitVis-Vid01,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,1,2,2
+PitVis-Vid01-2406-2417-sellotomy,PitVis-Vid01,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,3,2
+PitVis-Vid01-2406-2417-sellotomy,PitVis-Vid01,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,3,1,2,2
+PitVis-Vid01-2406-2417-sellotomy,PitVis-Vid01,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,3,1,2,2
+PitVis-Vid01-2406-2417-sellotomy,PitVis-Vid01,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,3,3
+PitVis-Vid01-2406-2417-sellotomy,PitVis-Vid01,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,4,2,3,2
+PitVis-Vid01-2406-2417-sellotomy,PitVis-Vid01,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,4,1,1,2
+PitVis-Vid01-3552-3563-durotomy,PitVis-Vid01,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,5,2,3,3
+PitVis-Vid01-3552-3563-durotomy,PitVis-Vid01,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,5,1,2,2
+PitVis-Vid01-3552-3563-durotomy,PitVis-Vid01,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,5,1,2,2
+PitVis-Vid01-3552-3563-durotomy,PitVis-Vid01,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,1,1,1
+PitVis-Vid01-3552-3563-durotomy,PitVis-Vid01,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,1,1,1
+PitVis-Vid01-3552-3563-durotomy,PitVis-Vid01,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,1,1,1
+PitVis-Vid01-3902-3913-tumour_excision,PitVis-Vid01,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,1,2,3
+PitVis-Vid01-3902-3913-tumour_excision,PitVis-Vid01,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,1,2,2
+PitVis-Vid01-3902-3913-tumour_excision,PitVis-Vid01,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,3,1,2,2
+PitVis-Vid01-3902-3913-tumour_excision,PitVis-Vid01,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,3,3
+PitVis-Vid01-3902-3913-tumour_excision,PitVis-Vid01,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,1,2,3
+PitVis-Vid01-3902-3913-tumour_excision,PitVis-Vid01,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,1,2,2
+PitVis-Vid01-6795-6806-synthetic_graft_placement,PitVis-Vid01,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,3,2,3,3
+PitVis-Vid01-6795-6806-synthetic_graft_placement,PitVis-Vid01,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,3,1,2,3
+PitVis-Vid01-6795-6806-synthetic_graft_placement,PitVis-Vid01,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,3,1,1,3
+PitVis-Vid01-6795-6806-synthetic_graft_placement,PitVis-Vid01,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,3,4
+PitVis-Vid01-6795-6806-synthetic_graft_placement,PitVis-Vid01,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,2,3,3
+PitVis-Vid01-6795-6806-synthetic_graft_placement,PitVis-Vid01,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,2,2,1
+PitVis-Vid01-6926-6937-fat_graft_placement,PitVis-Vid01,fat graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,3,3
+PitVis-Vid01-6926-6937-fat_graft_placement,PitVis-Vid01,fat graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,1,3,2
+PitVis-Vid01-6926-6937-fat_graft_placement,PitVis-Vid01,fat graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,1,2,2
+PitVis-Vid01-6926-6937-fat_graft_placement,PitVis-Vid01,fat graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,3,2
+PitVis-Vid01-6926-6937-fat_graft_placement,PitVis-Vid01,fat graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,1,2,2
+PitVis-Vid01-6926-6937-fat_graft_placement,PitVis-Vid01,fat graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,1,2,2
+PitVis-Vid01-7029-7040-dural_sealant,PitVis-Vid01,dural sealant,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,3,3
+PitVis-Vid01-7029-7040-dural_sealant,PitVis-Vid01,dural sealant,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,3,1,2,2
+PitVis-Vid01-7029-7040-dural_sealant,PitVis-Vid01,dural sealant,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,3,1,2,2
+PitVis-Vid01-7029-7040-dural_sealant,PitVis-Vid01,dural sealant,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,1,3,4
+PitVis-Vid01-7029-7040-dural_sealant,PitVis-Vid01,dural sealant,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,4,1,3,2
+PitVis-Vid01-7029-7040-dural_sealant,PitVis-Vid01,dural sealant,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,4,1,3,2
+PitVis-Vid01-7071-7082-debris_clearance,PitVis-Vid01,debris clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,3,1,1,1
+PitVis-Vid01-7071-7082-debris_clearance,PitVis-Vid01,debris clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,2,1,1,1
+PitVis-Vid01-7071-7082-debris_clearance,PitVis-Vid01,debris clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,2,1,1,1
+PitVis-Vid01-7071-7082-debris_clearance,PitVis-Vid01,debris clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,2,1,3,3
+PitVis-Vid01-7071-7082-debris_clearance,PitVis-Vid01,debris clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,1,1,2,2
+PitVis-Vid01-7071-7082-debris_clearance,PitVis-Vid01,debris clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,1,1,2,2
+PitVis-Vid02-23-34-nasal_corridor_creation,PitVis-Vid02,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,2,3
+PitVis-Vid02-23-34-nasal_corridor_creation,PitVis-Vid02,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,1,2,2
+PitVis-Vid02-23-34-nasal_corridor_creation,PitVis-Vid02,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,1,2,2
+PitVis-Vid02-23-34-nasal_corridor_creation,PitVis-Vid02,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,2,3
+PitVis-Vid02-23-34-nasal_corridor_creation,PitVis-Vid02,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,1,1,2
+PitVis-Vid02-23-34-nasal_corridor_creation,PitVis-Vid02,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,1,1,2
+PitVis-Vid02-488-499-anterior_sphenoidotomy,PitVis-Vid02,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,3,3
+PitVis-Vid02-488-499-anterior_sphenoidotomy,PitVis-Vid02,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,1,2,3
+PitVis-Vid02-488-499-anterior_sphenoidotomy,PitVis-Vid02,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,3,1,2,2
+PitVis-Vid02-488-499-anterior_sphenoidotomy,PitVis-Vid02,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,2,2
+PitVis-Vid02-488-499-anterior_sphenoidotomy,PitVis-Vid02,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,4,2,2,2
+PitVis-Vid02-488-499-anterior_sphenoidotomy,PitVis-Vid02,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,4,1,1,1
+PitVis-Vid02-979-990-septum_displacement,PitVis-Vid02,septum displacement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,3,3
+PitVis-Vid02-979-990-septum_displacement,PitVis-Vid02,septum displacement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,1,2,2
+PitVis-Vid02-979-990-septum_displacement,PitVis-Vid02,septum displacement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,1,1,1
+PitVis-Vid02-979-990-septum_displacement,PitVis-Vid02,septum displacement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,1,2,2
+PitVis-Vid02-979-990-septum_displacement,PitVis-Vid02,septum displacement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,4,1,2,2
+PitVis-Vid02-979-990-septum_displacement,PitVis-Vid02,septum displacement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,1,2,2
+PitVis-Vid02-1680-1691-sellotomy,PitVis-Vid02,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,2,2
+PitVis-Vid02-1680-1691-sellotomy,PitVis-Vid02,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,3,1,1,2
+PitVis-Vid02-1680-1691-sellotomy,PitVis-Vid02,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,3,1,1,2
+PitVis-Vid02-1680-1691-sellotomy,PitVis-Vid02,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,2,2,3,3
+PitVis-Vid02-1680-1691-sellotomy,PitVis-Vid02,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,2,1,2,2
+PitVis-Vid02-1680-1691-sellotomy,PitVis-Vid02,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,2,1,2,2
+PitVis-Vid02-1761-1772-sphenoid_sinus_clearance,PitVis-Vid02,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,3,3
+PitVis-Vid02-1761-1772-sphenoid_sinus_clearance,PitVis-Vid02,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,1,2,2
+PitVis-Vid02-1761-1772-sphenoid_sinus_clearance,PitVis-Vid02,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,1,2,2
+PitVis-Vid02-1761-1772-sphenoid_sinus_clearance,PitVis-Vid02,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,1,3,2
+PitVis-Vid02-1761-1772-sphenoid_sinus_clearance,PitVis-Vid02,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,1,2,2
+PitVis-Vid02-1761-1772-sphenoid_sinus_clearance,PitVis-Vid02,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,1,2,2
+PitVis-Vid02-2518-2529-haemostasis,PitVis-Vid02,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,3,4,4
+PitVis-Vid02-2518-2529-haemostasis,PitVis-Vid02,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,2,2,3
+PitVis-Vid02-2518-2529-haemostasis,PitVis-Vid02,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,2,2,2
+PitVis-Vid02-2518-2529-haemostasis,PitVis-Vid02,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,1,2
+PitVis-Vid02-2518-2529-haemostasis,PitVis-Vid02,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,2,1,2
+PitVis-Vid02-2518-2529-haemostasis,PitVis-Vid02,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,1,1,2
+PitVis-Vid02-2933-2944-durotomy,PitVis-Vid02,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,4,3,3
+PitVis-Vid02-2933-2944-durotomy,PitVis-Vid02,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,2,2,3
+PitVis-Vid02-2933-2944-durotomy,PitVis-Vid02,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,2,2,2
+PitVis-Vid02-2933-2944-durotomy,PitVis-Vid02,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,2,2
+PitVis-Vid02-2933-2944-durotomy,PitVis-Vid02,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,4,1,1,2
+PitVis-Vid02-2933-2944-durotomy,PitVis-Vid02,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,4,1,1,2
+PitVis-Vid02-3716-3727-tumour_excision,PitVis-Vid02,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,3,3
+PitVis-Vid02-3716-3727-tumour_excision,PitVis-Vid02,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,1,3,2
+PitVis-Vid02-3716-3727-tumour_excision,PitVis-Vid02,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,3,1,2,2
+PitVis-Vid02-3716-3727-tumour_excision,PitVis-Vid02,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,3,3
+PitVis-Vid02-3716-3727-tumour_excision,PitVis-Vid02,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,4,1,2,2
+PitVis-Vid02-3716-3727-tumour_excision,PitVis-Vid02,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,4,1,1,1
+PitVis-Vid02-5435-5446-synthetic_graft_placement,PitVis-Vid02,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,3,3
+PitVis-Vid02-5435-5446-synthetic_graft_placement,PitVis-Vid02,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,2,3,3
+PitVis-Vid02-5435-5446-synthetic_graft_placement,PitVis-Vid02,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,2,3,3
+PitVis-Vid02-5435-5446-synthetic_graft_placement,PitVis-Vid02,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,2,3
+PitVis-Vid02-5435-5446-synthetic_graft_placement,PitVis-Vid02,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,1,1,1
+PitVis-Vid02-5435-5446-synthetic_graft_placement,PitVis-Vid02,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,1,1,1
+PitVis-Vid02-5585-5596-fat_graft_placement,PitVis-Vid02,fat graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,3,2
+PitVis-Vid02-5585-5596-fat_graft_placement,PitVis-Vid02,fat graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,1,2,1
+PitVis-Vid02-5585-5596-fat_graft_placement,PitVis-Vid02,fat graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,1,2,1
+PitVis-Vid02-5585-5596-fat_graft_placement,PitVis-Vid02,fat graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,3,3
+PitVis-Vid02-5585-5596-fat_graft_placement,PitVis-Vid02,fat graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,1,2,2
+PitVis-Vid02-5585-5596-fat_graft_placement,PitVis-Vid02,fat graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,1,2,1
+PitVis-Vid02-5750-5761-dural_sealant,PitVis-Vid02,dural sealant,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,1,2,2
+PitVis-Vid02-5750-5761-dural_sealant,PitVis-Vid02,dural sealant,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,1,1,1
+PitVis-Vid02-5750-5761-dural_sealant,PitVis-Vid02,dural sealant,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,1,1,1
+PitVis-Vid02-5750-5761-dural_sealant,PitVis-Vid02,dural sealant,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,1,2,2
+PitVis-Vid02-5750-5761-dural_sealant,PitVis-Vid02,dural sealant,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,1,1,1
+PitVis-Vid02-5750-5761-dural_sealant,PitVis-Vid02,dural sealant,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,1,1,1
+PitVis-Vid02-5884-5895-debris_clearance,PitVis-Vid02,debris clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,1,4,4
+PitVis-Vid02-5884-5895-debris_clearance,PitVis-Vid02,debris clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,1,2,2
+PitVis-Vid02-5884-5895-debris_clearance,PitVis-Vid02,debris clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,1,2,2
+PitVis-Vid02-5884-5895-debris_clearance,PitVis-Vid02,debris clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,3,2
+PitVis-Vid02-5884-5895-debris_clearance,PitVis-Vid02,debris clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,2,3,1
+PitVis-Vid02-5884-5895-debris_clearance,PitVis-Vid02,debris clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,2,3,1
+PitVis-Vid03-59-70-nasal_corridor_creation,PitVis-Vid03,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,3,3
+PitVis-Vid03-59-70-nasal_corridor_creation,PitVis-Vid03,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,3,2,3,2
+PitVis-Vid03-59-70-nasal_corridor_creation,PitVis-Vid03,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,3,1,2,2
+PitVis-Vid03-59-70-nasal_corridor_creation,PitVis-Vid03,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,3,3,3
+PitVis-Vid03-59-70-nasal_corridor_creation,PitVis-Vid03,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,4,1,2,3
+PitVis-Vid03-59-70-nasal_corridor_creation,PitVis-Vid03,nasal corridor creation,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,4,1,2,2
+PitVis-Vid03-231-242-anterior_sphenoidotomy,PitVis-Vid03,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,4,4
+PitVis-Vid03-231-242-anterior_sphenoidotomy,PitVis-Vid03,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,2,3,3
+PitVis-Vid03-231-242-anterior_sphenoidotomy,PitVis-Vid03,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,1,2,2
+PitVis-Vid03-231-242-anterior_sphenoidotomy,PitVis-Vid03,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,3,2,3
+PitVis-Vid03-231-242-anterior_sphenoidotomy,PitVis-Vid03,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,4,1,2,2
+PitVis-Vid03-231-242-anterior_sphenoidotomy,PitVis-Vid03,anterior sphenoidotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,4,1,2,2
+PitVis-Vid03-737-748-sphenoid_sinus_clearance,PitVis-Vid03,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,1,1,2
+PitVis-Vid03-737-748-sphenoid_sinus_clearance,PitVis-Vid03,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,3,1,1,2
+PitVis-Vid03-737-748-sphenoid_sinus_clearance,PitVis-Vid03,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,3,1,1,2
+PitVis-Vid03-737-748-sphenoid_sinus_clearance,PitVis-Vid03,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,2,3,3
+PitVis-Vid03-737-748-sphenoid_sinus_clearance,PitVis-Vid03,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,4,2,2,2
+PitVis-Vid03-737-748-sphenoid_sinus_clearance,PitVis-Vid03,sphenoid sinus clearance,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,4,1,2,2
+PitVis-Vid03-1370-1381-sellotomy,PitVis-Vid03,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,2,4
+PitVis-Vid03-1370-1381-sellotomy,PitVis-Vid03,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,1,2,4
+PitVis-Vid03-1370-1381-sellotomy,PitVis-Vid03,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,1,2,4
+PitVis-Vid03-1370-1381-sellotomy,PitVis-Vid03,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,1,3,3
+PitVis-Vid03-1370-1381-sellotomy,PitVis-Vid03,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,4,1,2,2
+PitVis-Vid03-1370-1381-sellotomy,PitVis-Vid03,sellotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,4,1,2,2
+PitVis-Vid03-1991-2002-durotomy,PitVis-Vid03,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,3,4
+PitVis-Vid03-1991-2002-durotomy,PitVis-Vid03,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,1,2,3
+PitVis-Vid03-1991-2002-durotomy,PitVis-Vid03,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,1,2,1
+PitVis-Vid03-1991-2002-durotomy,PitVis-Vid03,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,3,3,3
+PitVis-Vid03-1991-2002-durotomy,PitVis-Vid03,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,3,3,3,2
+PitVis-Vid03-1991-2002-durotomy,PitVis-Vid03,durotomy,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,3,2,2,1
+PitVis-Vid03-2366-2377-tumour_excision,PitVis-Vid03,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,3,3
+PitVis-Vid03-2366-2377-tumour_excision,PitVis-Vid03,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,2,2,2
+PitVis-Vid03-2366-2377-tumour_excision,PitVis-Vid03,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,1,2,2
+PitVis-Vid03-2366-2377-tumour_excision,PitVis-Vid03,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,1,3,3
+PitVis-Vid03-2366-2377-tumour_excision,PitVis-Vid03,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,4,1,2,3
+PitVis-Vid03-2366-2377-tumour_excision,PitVis-Vid03,tumour excision,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,4,1,2,2
+PitVis-Vid03-3122-3133-haemostasis,PitVis-Vid03,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,1,3,3
+PitVis-Vid03-3122-3133-haemostasis,PitVis-Vid03,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,1,2,1
+PitVis-Vid03-3122-3133-haemostasis,PitVis-Vid03,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,1,2,1
+PitVis-Vid03-3122-3133-haemostasis,PitVis-Vid03,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,3,3,4
+PitVis-Vid03-3122-3133-haemostasis,PitVis-Vid03,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,4,1,2,2
+PitVis-Vid03-3122-3133-haemostasis,PitVis-Vid03,haemostasis,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,4,1,2,2
+PitVis-Vid03-3159-3170-synthetic_graft_placement,PitVis-Vid03,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,1,4,2,3,3
+PitVis-Vid03-3159-3170-synthetic_graft_placement,PitVis-Vid03,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,3,4,2,2,2
+PitVis-Vid03-3159-3170-synthetic_graft_placement,PitVis-Vid03,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,baseline,8,4,1,1,2
+PitVis-Vid03-3159-3170-synthetic_graft_placement,PitVis-Vid03,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,1,4,1,1,2
+PitVis-Vid03-3159-3170-synthetic_graft_placement,PitVis-Vid03,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,3,4,1,1,1
+PitVis-Vid03-3159-3170-synthetic_graft_placement,PitVis-Vid03,synthetic graft placement,Veo-3,Endoscopic Pituitary Surgery,R2,stage-aware,8,4,1,1,1
